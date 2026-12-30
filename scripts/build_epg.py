@@ -477,7 +477,7 @@ ZEE5_HEADERS = {
     "Accept": "application/json, text/plain, */*",
 }
 # source_id, display name, market country, IANA timezone
-ZEE5_INDIA_CHANNELS = [
+ZEE5_INTL_CHANNELS = [
     ('0-9-zing', 'Zing', 'IN', 'Asia/Kolkata'),
     ('0-9-348', 'Zee Zest HD', 'IN', 'Asia/Kolkata'),
     ('0-9-zeeyuva', 'Zee Yuva', 'IN', 'Asia/Kolkata'),
