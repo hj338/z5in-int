@@ -1,4 +1,4 @@
-name: Build ZEE5 International EPG
+name: Build Z5 ind-Int EPG
 
 on:
   workflow_dispatch:
