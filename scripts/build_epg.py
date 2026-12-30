@@ -480,6 +480,7 @@ ZEE5_HEADERS = {
 ZEE5_INTL_CHANNELS = [
     ("0-9-channel_122044711", "&TV HD International", "GB", "Europe/London"),
     ("0-9-channel_1510237423", "&TV HD USA", "US", "America/New_York"),
+    ("0-9-zeecinemahd", "Zee Cinema HD India", "IN", "Asia/Kolkata"),
     ("0-9-9z5910243", "Great! Movies UK", "GB", "Europe/London"),
     ("0-9-9z5910523", "Great! Mystery UK", "GB", "Europe/London"),
     ("0-9-9z5910524", "Great! Romance UK", "GB", "Europe/London"),
