@@ -568,9 +568,6 @@ ZEE5_INDIA_CHANNELS = [
     ('0-9-tvhd_0', '&TV HD', 'IN', 'Asia/Kolkata'),
     ('0-9-tvpictureshd', '&Pictures HD', 'IN', 'Asia/Kolkata'),
     ('0-9-pictures', '&Pictures', 'IN', 'Asia/Kolkata'),
-]
-
-ZEE5_INTL_CHANNELS = [
     ('0-9-channel_1643519345', 'Zing USA', 'US', 'America/New_York'),
     ('0-9-9z51102253', 'Zee Zonke', 'ZA', 'Africa/Johannesburg'),
     ('0-9-channel_1586895760', 'Zee TV USA', 'US', 'America/New_York'),
