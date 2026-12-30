@@ -478,6 +478,35 @@ ZEE5_HEADERS = {
 }
 # source_id, display name, market country, IANA timezone
 ZEE5_INTL_CHANNELS = [
+    ("0-9-channel_122044711", "&TV HD International", "GB", "Europe/London"),
+    ("0-9-channel_1510237423", "&TV HD USA", "US", "America/New_York"),
+    ("0-9-9z5910243", "Great! Movies UK", "GB", "Europe/London"),
+    ("0-9-9z5910523", "Great! Mystery UK", "GB", "Europe/London"),
+    ("0-9-9z5910524", "Great! Romance UK", "GB", "Europe/London"),
+    ("0-9-9z5910525", "POP UK", "GB", "Europe/London"),
+    ("0-9-9z5910527", "POP UP UK", "GB", "Europe/London"),
+    ("0-9-9z5910526", "Tiny Pop UK", "GB", "Europe/London"),
+    ("0-9-zeeaflam", "Zee Aflam Middle East", "AE", "Asia/Dubai"),
+    ("0-9-9z5817235", "Zee Aflam HD Middle East", "AE", "Asia/Dubai"),
+    ("0-9-zeealwan", "Zee Alwan Middle East", "AE", "Asia/Dubai"),
+    ("0-9-9z5817234", "Zee Alwan HD Middle East", "AE", "Asia/Dubai"),
+    ("0-9-366", "Zee Bangla International", "GB", "Europe/London"),
+    ("0-9-zeecinemaintl", "Zee Cinema Middle East", "AE", "Asia/Dubai"),
+    ("0-9-zeecinemauk", "Zee Cinema UK", "GB", "Europe/London"),
+    ("0-9-179", "Zee Cinema USA", "US", "America/New_York"),
+    ("0-9-channel_926372368", "Zee Marathi USA", "US", "America/New_York"),
+    ("0-9-9z5825786", "Zee One UK", "GB", "Europe/London"),
+    ("0-9-9z5829362", "Zee One French", "FR", "Europe/Paris"),
+    ("0-9-161", "Zee One German", "DE", "Europe/Berlin"),
+    ("0-9-9z5950417", "Zee Punjabi HD UK", "GB", "Europe/London"),
+    ("0-9-360", "Zee Tamil HD APAC", "SG", "Asia/Singapore"),
+    ("0-9-zeetvapac", "Zee TV APAC HD", "SG", "Asia/Singapore"),
+    ("0-9-9z5898964", "Zee TV DE", "DE", "Europe/Berlin"),
+    ("0-9-channel_1017420475", "Zee TV HD Canada", "CA", "America/Toronto"),
+    ("0-9-zeetvuk", "Zee TV HD UK", "GB", "Europe/London"),
+    ("0-9-channel_341994370", "Zee TV HD USA", "US", "America/New_York"),
+    ("0-9-tvme", "Zee TV Middle East", "AE", "Asia/Dubai"),
+    ("0-9-channel_1586895760", "Zee TV USA", "US", "America/New_York"),
     ('0-9-zing', 'Zing', 'IN', 'Asia/Kolkata'),
     ('0-9-348', 'Zee Zest HD', 'IN', 'Asia/Kolkata'),
     ('0-9-zeeyuva', 'Zee Yuva', 'IN', 'Asia/Kolkata'),
@@ -568,40 +597,7 @@ ZEE5_INTL_CHANNELS = [
     ('0-9-tvhd_0', '&TV HD', 'IN', 'Asia/Kolkata'),
     ('0-9-tvpictureshd', '&Pictures HD', 'IN', 'Asia/Kolkata'),
     ('0-9-pictures', '&Pictures', 'IN', 'Asia/Kolkata'),
-    ('0-9-channel_1643519345', 'Zing USA', 'US', 'America/New_York'),
-    ('0-9-9z51102253', 'Zee Zonke', 'ZA', 'Africa/Johannesburg'),
-    ('0-9-channel_1586895760', 'Zee TV USA', 'US', 'America/New_York'),
-    ('0-9-tvme', 'Zee TV ME', 'AE', 'Asia/Dubai'),
-    ('0-9-channel_341994370', 'Zee TV HD USA', 'US', 'America/New_York'),
-    ('0-9-zeetvuk', 'Zee TV HD UK', 'GB', 'Europe/London'),
-    ('0-9-channel_1017420475', 'Zee TV HD Canada', 'CA', 'America/Toronto'),
-    ('0-9-9z5898964', 'Zee TV DE', 'DE', 'Europe/Berlin'),
-    ('0-9-zeetvapac', 'Zee TV APAC HD', 'SG', 'Asia/Singapore'),
-    ('0-9-360', 'Zee Tamil HD APAC', 'SG', 'Asia/Singapore'),
-    ('0-9-9z5950417', 'Zee Punjabi HD UK', 'GB', 'Europe/London'),
-    ('0-9-161', 'Zee One German', 'DE', 'Europe/Berlin'),
-    ('0-9-9z5829362', 'Zee One French', 'FR', 'Europe/Paris'),
-    ('0-9-9z51105416', 'Zee One', 'GB', 'Europe/London'),
-    ('0-9-9z5825786', 'Zee One', 'GB', 'Europe/London'),
-    ('0-9-channel_926372368', 'Zee Marathi USA', 'US', 'America/New_York'),
-    ('0-9-179', 'Zee Cinema USA', 'US', 'America/New_York'),
-    ('0-9-zeecinemauk', 'Zee Cinema UK', 'GB', 'Europe/London'),
-    ('0-9-zeecinemaintl', 'Zee Cinema ME', 'AE', 'Asia/Dubai'),
-    ('0-9-zeebioskop', 'Zee Bioskop', 'ID', 'Asia/Jakarta'),
-    ('0-9-366', 'Zee Bangla International', 'GB', 'Europe/London'),
-    ('0-9-9z5817234', 'Zee Alwan HD', 'AE', 'Asia/Dubai'),
-    ('0-9-zeealwan', 'Zee Alwan', 'AE', 'Asia/Dubai'),
-    ('0-9-9z5817235', 'Zee Aflam HD', 'AE', 'Asia/Dubai'),
-    ('0-9-zeeaflam', 'Zee Aflam', 'AE', 'Asia/Dubai'),
-    ('0-9-9z5910526', 'Tiny Pop', 'GB', 'Europe/London'),
-    ('0-9-9z5910527', 'POP UP', 'GB', 'Europe/London'),
-    ('0-9-9z5910525', 'POP', 'GB', 'Europe/London'),
-    ('0-9-9z5910523', 'Great! Mystery', 'GB', 'Europe/London'),
-    ('0-9-9z5910243', 'Great! Movies', 'GB', 'Europe/London'),
-    ('0-9-9z5910524', 'Great! Christmas', 'GB', 'Europe/London'),
-    ('0-9-channel_1510237423', '&TV HD USA', 'US', 'America/New_York'),
-    ('0-9-channel_122044711', '&TV HD', 'GB', 'Europe/London'),
-    ('0-9-9z51123431', 'Zee Magic', 'FR', 'Europe/Paris'),
+    ("0-9-channel_1643519345", "Zing USA", "US", "America/New_York"),
 ]
 
 
@@ -702,6 +698,8 @@ def collect_zee5_intl():
     for ch in channels:
         LOG.info("%s channel=%s programmes=%s", provider, ch.name, counts.get(ch.xml_id, 0))
     return channels, programmes
+
+
 
 # ---------------- Samsung TV Plus India ----------------
 # This is the currently working India XMLTV export used by public Samsung TV+
