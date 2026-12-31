@@ -34,7 +34,7 @@ jobs:
             exit 0
           fi
           last_success=""
-          while IFS= read -r run_id created_at; do
+          while IFS=$'\t' read -r run_id created_at; do
             [ -z "$run_id" ] && continue
             build_ok=$(gh run view "$run_id" --repo "$GH_REPO" --json jobs --jq '[.jobs[] | select(.name == "build" and .conclusion == "success")] | length')
             if [ "$build_ok" = "1" ]; then
@@ -52,7 +52,7 @@ jobs:
           now = datetime.datetime.now(datetime.timezone.utc)
           due = (now-last).total_seconds() >= 2*24*60*60
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
-              f.write(f"run_build={'true' if due else 'false'}\\n")
+              f.write(f"run_build={'true' if due else 'false'}\n")
           PY
 
   build:
@@ -106,7 +106,7 @@ jobs:
           now = datetime.datetime.now(datetime.timezone.utc)
           due = (now-last).total_seconds() >= 2*24*60*60
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
-              f.write(f"run_build={'true' if due else 'false'}\\n")
+              f.write(f"run_build={'true' if due else 'false'}\n")
           PY
 
   build:
